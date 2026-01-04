@@ -1,0 +1,114 @@
+/* Root Identity Manager - UI Lock Style */
+:root {
+    --primary: #0084c8;
+    --primary-hover: #0071ac;
+    --bg-main: #f0f4f8;
+    --bg-card: #ffffff;
+    --text-main: #1e293b;
+    --text-muted: #64748b;
+    --border-color: #e2e8f0;
+
+    /* Status Colors */
+    --status-active: #10b981;
+    --status-restricted: #f43f5e;
+    --status-pending: #f59e0b;
+}
+
+/* Base Adjustments */
+body {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Utilities */
+.rounded-3xl {
+    border-radius: 1.5rem;
+}
+
+.shadow-soft {
+    box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
+}
+
+/* Sidebar Active State */
+.sidebar-active {
+    background-color: var(--primary) !important;
+    color: white !important;
+}
+
+/* Stat Icon Backgrounds */
+.bg-icon-blue {
+    background-color: #0084c8;
+}
+
+.bg-icon-green {
+    background-color: #10b981;
+}
+
+.bg-icon-red {
+    background-color: #f43f5e;
+}
+
+.bg-icon-orange {
+    background-color: #f59e0b;
+}
+
+/* Alert Banner Pulse */
+@keyframes soft-pulse {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+    50% {
+        transform: scale(1.1);
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.animate-soft-pulse {
+    animation: soft-pulse 2s infinite ease-in-out;
+}
+
+/* Dashboard Grid Adjustments */
+.platform-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+@media (max-width: 1280px) {
+    .platform-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .platform-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
